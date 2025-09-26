@@ -1,0 +1,71 @@
+.container {
+    display: flex;
+    width: 100vw;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: blue;
+    color: aliceblue;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.secao-principal {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.informacoes {
+    background: url(../img/back-g.avif) no-repeat center;
+    background-size: cover;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    border-radius: 2px;
+}
+
+
+.principais-exercicios {
+    background: url(../img/agachamento-livre\(1\).jpg) no-repeat center;
+    background-size: cover;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    border-radius: 2px;
+}
+
+.contatos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 0;
+}
+
+.contatos ul {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.contatos h4 {
+    margin: 20px 0px;
+}

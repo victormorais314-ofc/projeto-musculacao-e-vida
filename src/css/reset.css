@@ -1,0 +1,21 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+
+    background-color: #363740;
+}
+
+a {
+    text-decoration: none;
+    color: aliceblue;
+}
+
+ul{
+
+    list-style: none;
+}
